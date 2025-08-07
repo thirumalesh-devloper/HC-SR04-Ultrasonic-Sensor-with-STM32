@@ -151,36 +151,11 @@ For higher precision timing, uncomment `#define USE_TIMER_FOR_MICROSECONDS` and 
 - Implement interrupt-driven measurements for real-time applications
 - Add filtering algorithms for noisy environments
 
-## 📈 Technical Specifications
-
-- **Measurement Range**: 2cm - 400cm
-- **Accuracy**: ±3mm
-- **Resolution**: 0.3cm
-- **Update Rate**: 2Hz (configurable)
-- **Operating Voltage**: 5V DC
-- **Operating Current**: 15mA
-- **Operating Frequency**: 40kHz
-
-## 🔄 Future Enhancements
-
-- [ ] Multi-sensor support
-- [ ] Data logging to SD card
-- [ ] Bluetooth/WiFi connectivity
-- [ ] Advanced filtering algorithms
-- [ ] Interrupt-based measurements
-- [ ] Low-power sleep modes
 
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/new-feature`)
-3. Commit your changes (`git commit -am 'Add new feature'`)
-4. Push to the branch (`git push origin feature/new-feature`)
-5. Create a Pull Request
 
 ## 📧 Contact
 
